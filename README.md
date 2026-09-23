@@ -1,2 +1,26 @@
 # LeetCode
 Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+<!---LeetCode Topics End-->
