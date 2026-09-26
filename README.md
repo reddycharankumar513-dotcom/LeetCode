@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
+| [0018-4sum](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0031-next-permutation](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0031-next-permutation/) | Medium |
 | [0036-valid-sudoku](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0041-first-missing-positive/) | Hard |
@@ -80,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -89,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
+| [0018-4sum](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0031-next-permutation](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0031-next-permutation/) | Medium |
 | [0042-trapping-rain-water](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0075-sort-colors/) | Medium |
