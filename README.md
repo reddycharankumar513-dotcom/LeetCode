@@ -77,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0409-longest-palindrome](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
 | [0763-partition-labels](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0763-partition-labels/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,4 +181,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 <!---LeetCode Topics End-->
