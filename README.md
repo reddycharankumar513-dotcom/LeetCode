@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0454-4sum-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0454-4sum-ii/) | Medium |
 | [0525-contiguous-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0977-squares-of-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -97,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 ## Breadth-First Search
@@ -111,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1096-brace-expansion-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 ## Two Pointers
@@ -127,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0283-move-zeroes](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0567-permutation-in-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0763-partition-labels](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0763-partition-labels/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Divide and Conquer
@@ -171,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0409-longest-palindrome](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0763-partition-labels](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0763-partition-labels/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -180,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
