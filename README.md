@@ -220,6 +220,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
+| [0206-reverse-linked-list](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
@@ -250,4 +251,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0682-baseball-game/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
