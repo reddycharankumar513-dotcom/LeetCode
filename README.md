@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0049-group-anagrams](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0049-group-anagrams/) | Medium |
+| [0301-remove-invalid-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0409-longest-palindrome](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0567-permutation-in-string/) | Medium |
@@ -110,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
+| [0301-remove-invalid-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
@@ -130,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0301-remove-invalid-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
