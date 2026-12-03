@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0674-longest-continuous-increasing-subsequence/) | Easy |
 | [0682-baseball-game](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0682-baseball-game/) | Easy |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0904-fruit-into-baskets](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0904-fruit-into-baskets/) | Medium |
