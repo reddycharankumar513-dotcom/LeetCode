@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2225-find-players-with-zero-or-one-losses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
