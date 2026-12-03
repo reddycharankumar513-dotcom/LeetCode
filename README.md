@@ -50,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0049-group-anagrams/) | Medium |
+| [0076-minimum-window-substring](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0141-linked-list-cycle](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -78,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0076-minimum-window-substring](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -109,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0049-group-anagrams](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0049-group-anagrams/) | Medium |
+| [0076-minimum-window-substring](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0409-longest-palindrome](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
