@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -141,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -311,6 +313,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0682-baseball-game/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
