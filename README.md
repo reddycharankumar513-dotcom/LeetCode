@@ -129,6 +129,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0050-powx-n](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -350,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0021-merge-two-sorted-lists](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
+| [0779-k-th-symbol-in-grammar](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -361,6 +363,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0779-k-th-symbol-in-grammar](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [2351-first-letter-to-appear-twice](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 ## Binary Indexed Tree
