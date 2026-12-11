@@ -170,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +237,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0917-reverse-only-letters](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0917-reverse-only-letters/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
