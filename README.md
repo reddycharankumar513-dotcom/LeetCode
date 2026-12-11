@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1550-three-consecutive-odds](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1550-three-consecutive-odds/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1991-find-the-middle-index-in-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
@@ -126,6 +127,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1991-find-the-middle-index-in-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 ## Math
