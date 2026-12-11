@@ -133,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
@@ -313,6 +314,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0092-reverse-linked-list-ii](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0092-reverse-linked-list-ii/) | Medium |
@@ -357,6 +359,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
