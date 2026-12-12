@@ -34,3 +34,15 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Math](Topics/math/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 <!---LeetHub Summary End-->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+<!---LeetCode Topics End-->
