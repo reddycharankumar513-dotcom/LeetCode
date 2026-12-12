@@ -6,30 +6,35 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 0 | 1 | 0 |
+| 2 | 0 | 2 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 1 |
+| 2 days | 2 days | 2 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-11 | 1 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Linked List | 1 | 100% |
-| Math | 1 | 100% |
-| Recursion | 1 | 100% |
+| Array | 1 | 50% |
+| Binary Search | 1 | 50% |
+| Linked List | 1 | 50% |
+| Math | 1 | 50% |
+| Recursion | 1 | 50% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
+| [Array](Topics/array/) | 1 |
+| [Binary Search](Topics/binary-search/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
