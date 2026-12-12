@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2026-12-12T13:57:45.621Z",
+  "problems": [
+    {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "problemName": "0540-single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "folderPath": "0540-single-element-in-a-sorted-array/",
+      "readmePath": "0540-single-element-in-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0540-single-element-in-a-sorted-array.py",
+          "path": "0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.py",
+          "sha": "7dc55a1e5c7afa2e643aa28c246970ddad633f65",
+          "lastSyncedAt": "2026-12-12T13:57:45.621Z"
+        }
+      ]
+    }
+  ]
+}
