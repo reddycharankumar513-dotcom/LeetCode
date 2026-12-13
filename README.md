@@ -53,4 +53,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 <!---LeetCode Topics End-->
