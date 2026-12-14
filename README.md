@@ -48,10 +48,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 ## String
 | Problem Name | Difficulty |
