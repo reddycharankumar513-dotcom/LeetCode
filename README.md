@@ -6,7 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 1 | 3 | 0 |
+| 5 | 1 | 4 | 0 |
 
 ## Activity
 
@@ -19,25 +19,25 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
-| 2026-12-14 | 1 |
+| 2026-12-14 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 2 | 50% |
-| Binary Search | 2 | 50% |
-| Linked List | 1 | 25% |
-| Math | 1 | 25% |
-| Recursion | 1 | 25% |
-| String | 1 | 25% |
+| Array | 3 | 60% |
+| Binary Search | 3 | 60% |
+| Linked List | 1 | 20% |
+| Math | 1 | 20% |
+| Recursion | 1 | 20% |
+| String | 1 | 20% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 2 |
-| [Binary Search](Topics/binary-search/) | 2 |
+| [Array](Topics/array/) | 3 |
+| [Binary Search](Topics/binary-search/) | 3 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
