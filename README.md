@@ -38,8 +38,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | --- | ---: |
 | [Array](Topics/array/) | 3 |
 | [Binary Search](Topics/binary-search/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 1 |
+| [Math](Topics/math/) | 2 |
+| [Memoization](Topics/memoization/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [String](Topics/string/) | 1 |
 <!---LeetHub Summary End-->
