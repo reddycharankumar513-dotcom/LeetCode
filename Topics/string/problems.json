@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:04:05.178Z",
+  "updatedAt": "2026-12-21T05:04:48.256Z",
   "problems": [
     {
       "frontendId": "3",
@@ -292,6 +292,26 @@
           "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.py",
           "sha": "1095f917277e3f09c4cfe0a0e3c28c080ec7c8f1",
           "lastSyncedAt": "2026-12-21T05:00:07.979Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4106",
+      "title": "Find Mismatched Segments Between Two Strings",
+      "slug": "find-mismatched-segments-between-two-strings",
+      "problemName": "4106-find-mismatched-segments-between-two-strings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-mismatched-segments-between-two-strings/",
+      "folderPath": "4106-find-mismatched-segments-between-two-strings/",
+      "readmePath": "4106-find-mismatched-segments-between-two-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4106-find-mismatched-segments-between-two-strings.py",
+          "path": "4106-find-mismatched-segments-between-two-strings/4106-find-mismatched-segments-between-two-strings.py",
+          "sha": "eb0c37f30382b5efcd9af5b7bf990dc80aed34e8",
+          "lastSyncedAt": "2026-12-21T05:04:48.256Z"
         }
       ]
     }
