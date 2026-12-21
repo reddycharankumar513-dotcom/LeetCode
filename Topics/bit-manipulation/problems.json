@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-21T05:00:35.405Z",
+  "problems": [
+    {
+      "frontendId": "779",
+      "title": "K-th Symbol in Grammar",
+      "slug": "k-th-symbol-in-grammar",
+      "problemName": "0779-k-th-symbol-in-grammar",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-th-symbol-in-grammar/",
+      "folderPath": "0779-k-th-symbol-in-grammar/",
+      "readmePath": "0779-k-th-symbol-in-grammar/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0779-k-th-symbol-in-grammar.py",
+          "path": "0779-k-th-symbol-in-grammar/0779-k-th-symbol-in-grammar.py",
+          "sha": "ac4891ec1b34cf2f733345dbba594a09a601cfab",
+          "lastSyncedAt": "2026-12-21T05:00:35.405Z"
+        }
+      ]
+    }
+  ]
+}
