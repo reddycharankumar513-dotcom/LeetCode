@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:01:18.322Z",
+  "updatedAt": "2026-12-21T05:02:13.652Z",
   "problems": [
     {
       "frontendId": "33",
@@ -104,6 +104,26 @@
           "path": "1482-minimum-number-of-days-to-make-m-bouquets/1482-minimum-number-of-days-to-make-m-bouquets.py",
           "sha": "96112b6560ef09877e6fd08a1bce4466a5eafc23",
           "lastSyncedAt": "2026-12-21T05:00:54.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1550",
+      "title": "Three Consecutive Odds",
+      "slug": "three-consecutive-odds",
+      "problemName": "1550-three-consecutive-odds",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-consecutive-odds/",
+      "folderPath": "1550-three-consecutive-odds/",
+      "readmePath": "1550-three-consecutive-odds/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1550-three-consecutive-odds.py",
+          "path": "1550-three-consecutive-odds/1550-three-consecutive-odds.py",
+          "sha": "590723ca87b87e4e52c22e488792cd7bfb54e459",
+          "lastSyncedAt": "2026-12-21T05:02:13.652Z"
         }
       ]
     },
