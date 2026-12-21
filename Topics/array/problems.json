@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:03:15.740Z",
+  "updatedAt": "2026-12-21T05:03:32.021Z",
   "problems": [
     {
       "frontendId": "33",
@@ -104,6 +104,26 @@
           "path": "0674-longest-continuous-increasing-subsequence/0674-longest-continuous-increasing-subsequence.py",
           "sha": "d1cca0263919cb072dde1c02b4db047c992244d2",
           "lastSyncedAt": "2026-12-21T05:02:21.623Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0904-fruit-into-baskets.py",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.py",
+          "sha": "a2338d3a498917e1c193825e4cde64f1c8e79ed0",
+          "lastSyncedAt": "2026-12-21T05:03:32.021Z"
         }
       ]
     },
