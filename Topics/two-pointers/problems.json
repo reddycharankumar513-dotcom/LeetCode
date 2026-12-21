@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-21T05:01:17.594Z",
+  "updatedAt": "2026-12-21T05:01:42.618Z",
   "problems": [
     {
       "frontendId": "1961",
@@ -24,6 +24,26 @@
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.py",
           "sha": "e7adf21f73f003f8d39da1f1ffaebbc10c40939f",
           "lastSyncedAt": "2026-12-21T05:01:17.594Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3884-first-matching-character-from-both-ends.py",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.py",
+          "sha": "d093c145b260d1eedba538013c60313c8853beab",
+          "lastSyncedAt": "2026-12-21T05:01:42.618Z"
         }
       ]
     },
