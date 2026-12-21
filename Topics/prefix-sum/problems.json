@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-21T05:00:16.873Z",
+  "updatedAt": "2026-12-21T05:01:05.425Z",
   "problems": [
     {
       "frontendId": "1991",
@@ -44,6 +44,26 @@
           "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
           "sha": "ca8078d43f4f3e633206c578a6fb5a4b8bd453db",
           "lastSyncedAt": "2026-12-21T05:00:16.873Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2302",
+      "title": "Count Subarrays With Score Less Than K",
+      "slug": "count-subarrays-with-score-less-than-k",
+      "problemName": "2302-count-subarrays-with-score-less-than-k",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-score-less-than-k/",
+      "folderPath": "2302-count-subarrays-with-score-less-than-k/",
+      "readmePath": "2302-count-subarrays-with-score-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2302-count-subarrays-with-score-less-than-k.py",
+          "path": "2302-count-subarrays-with-score-less-than-k/2302-count-subarrays-with-score-less-than-k.py",
+          "sha": "ea127926ce7c15dd56b53f28e6581c59a246a31e",
+          "lastSyncedAt": "2026-12-21T05:01:05.425Z"
         }
       ]
     }
