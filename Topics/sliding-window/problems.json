@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-21T05:03:21.175Z",
+  "updatedAt": "2026-12-21T05:03:32.021Z",
   "problems": [
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "0904-fruit-into-baskets/",
+      "readmePath": "0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0904-fruit-into-baskets.py",
+          "path": "0904-fruit-into-baskets/0904-fruit-into-baskets.py",
+          "sha": "a2338d3a498917e1c193825e4cde64f1c8e79ed0",
+          "lastSyncedAt": "2026-12-21T05:03:32.021Z"
+        }
+      ]
+    },
     {
       "frontendId": "1208",
       "title": "Get Equal Substrings Within Budget",
