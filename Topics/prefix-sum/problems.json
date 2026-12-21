@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-12-21T04:59:57.467Z",
+  "problems": [
+    {
+      "frontendId": "1991",
+      "title": "Find the Middle Index in Array",
+      "slug": "find-the-middle-index-in-array",
+      "problemName": "1991-find-the-middle-index-in-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-middle-index-in-array/",
+      "folderPath": "1991-find-the-middle-index-in-array/",
+      "readmePath": "1991-find-the-middle-index-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1991-find-the-middle-index-in-array.py",
+          "path": "1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.py",
+          "sha": "56a40d699733cbc4ccc42e69ea9f47cb666ad0a4",
+          "lastSyncedAt": "2026-12-21T04:59:57.467Z"
+        }
+      ]
+    }
+  ]
+}
