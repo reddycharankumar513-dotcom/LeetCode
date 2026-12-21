@@ -6,44 +6,52 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 5 | 1 | 4 | 0 |
+| 8 | 3 | 5 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 4 |
+| 1 days | 4 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 3 |
 | 2026-12-14 | 2 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 60% |
-| Binary Search | 3 | 60% |
-| Linked List | 1 | 20% |
-| Math | 1 | 20% |
-| Recursion | 1 | 20% |
-| String | 1 | 20% |
+| Array | 4 | 50% |
+| Binary Search | 3 | 38% |
+| String | 2 | 25% |
+| Linked List | 1 | 13% |
+| Math | 1 | 13% |
+| Recursion | 1 | 13% |
+| Two Pointers | 1 | 13% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 3 |
-| [Binary Search](Topics/binary-search/) | 3 |
+| [Array](Topics/array/) | 10 |
+| [Binary Search](Topics/binary-search/) | 6 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
-| [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 2 |
+| [Hash Table](Topics/hash-table/) | 1 |
+| [Linked List](Topics/linked-list/) | 2 |
+| [Math](Topics/math/) | 4 |
 | [Memoization](Topics/memoization/) | 1 |
-| [Recursion](Topics/recursion/) | 1 |
-| [String](Topics/string/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 3 |
+| [Recursion](Topics/recursion/) | 3 |
+| [Simulation](Topics/simulation/) | 1 |
+| [Sliding Window](Topics/sliding-window/) | 1 |
+| [String](Topics/string/) | 3 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
 
 <!---LeetCode Topics Start-->
