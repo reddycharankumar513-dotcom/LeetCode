@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T14:32:50.646Z",
+  "updatedAt": "2026-12-21T04:59:20.872Z",
   "problems": [
     {
       "frontendId": "1844",
@@ -17,6 +17,14 @@
       "folderPath": "1844-replace-all-digits-with-characters/",
       "readmePath": "1844-replace-all-digits-with-characters/README.md",
       "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1844-replace-all-digits-with-characters.cpp",
+          "path": "1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.cpp",
+          "sha": "7ca04681f58423ad10974c24479e7dc69630fd18",
+          "lastSyncedAt": "2026-12-21T04:59:20.872Z"
+        },
         {
           "language": "Python3",
           "extension": ".py",
