@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "graph",
+    "name": "Graph Theory",
+    "tagId": "24"
+  },
+  "updatedAt": "2026-12-21T05:04:22.740Z",
+  "problems": [
+    {
+      "frontendId": "1203",
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "slug": "sort-items-by-groups-respecting-dependencies",
+      "problemName": "1203-sort-items-by-groups-respecting-dependencies",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+      "folderPath": "1203-sort-items-by-groups-respecting-dependencies/",
+      "readmePath": "1203-sort-items-by-groups-respecting-dependencies/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1203-sort-items-by-groups-respecting-dependencies.py",
+          "path": "1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.py",
+          "sha": "e010ef631daa9a1c3d19d09cd53006c39fcb3981",
+          "lastSyncedAt": "2026-12-21T05:04:22.740Z"
+        }
+      ]
+    }
+  ]
+}
