@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:03:05.279Z",
+  "updatedAt": "2026-12-21T05:03:15.740Z",
   "problems": [
     {
       "frontendId": "33",
@@ -144,6 +144,26 @@
           "path": "1550-three-consecutive-odds/1550-three-consecutive-odds.py",
           "sha": "590723ca87b87e4e52c22e488792cd7bfb54e459",
           "lastSyncedAt": "2026-12-21T05:02:13.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1920-build-array-from-permutation.py",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.py",
+          "sha": "355c7dac1468ed68e570f0d149c5f30e9309758e",
+          "lastSyncedAt": "2026-12-21T05:03:15.740Z"
         }
       ]
     },
