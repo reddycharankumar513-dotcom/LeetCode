@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:01:50.286Z",
+  "updatedAt": "2026-12-21T05:02:01.792Z",
   "problems": [
     {
       "frontendId": "1844",
@@ -72,6 +72,26 @@
           "path": "2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py",
           "sha": "69942b1ec462f263a87d63e7c932f0455aeb025f",
           "lastSyncedAt": "2026-12-21T05:01:50.286Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3541",
+      "title": "Find Most Frequent Vowel and Consonant",
+      "slug": "find-most-frequent-vowel-and-consonant",
+      "problemName": "3541-find-most-frequent-vowel-and-consonant",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-most-frequent-vowel-and-consonant/",
+      "folderPath": "3541-find-most-frequent-vowel-and-consonant/",
+      "readmePath": "3541-find-most-frequent-vowel-and-consonant/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3541-find-most-frequent-vowel-and-consonant.py",
+          "path": "3541-find-most-frequent-vowel-and-consonant/3541-find-most-frequent-vowel-and-consonant.py",
+          "sha": "b6c96a90dc2d32777b959b0d8de0ce0a820ef646",
+          "lastSyncedAt": "2026-12-21T05:02:01.792Z"
         }
       ]
     },
