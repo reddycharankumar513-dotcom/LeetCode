@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-21T05:03:58.112Z",
+  "updatedAt": "2026-12-21T05:04:05.178Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.py",
           "sha": "0e99e5e277a871a51e020a971033f3321eb2e8ed",
           "lastSyncedAt": "2026-12-21T05:03:50.794Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "problemName": "0424-longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "folderPath": "0424-longest-repeating-character-replacement/",
+      "readmePath": "0424-longest-repeating-character-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0424-longest-repeating-character-replacement.py",
+          "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
+          "sha": "38e30e75f0dc113ea9cbe33e4050db66088093a7",
+          "lastSyncedAt": "2026-12-21T05:04:05.178Z"
         }
       ]
     },
