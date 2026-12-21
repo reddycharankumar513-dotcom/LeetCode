@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:08:35.997Z",
+  "updatedAt": "2026-12-21T05:08:48.972Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "38e30e75f0dc113ea9cbe33e4050db66088093a7",
           "lastSyncedAt": "2026-12-21T05:04:05.178Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "856",
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "problemName": "0856-score-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-parentheses/",
+      "folderPath": "0856-score-of-parentheses/",
+      "readmePath": "0856-score-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0856-score-of-parentheses.py",
+          "path": "0856-score-of-parentheses/0856-score-of-parentheses.py",
+          "sha": "2dbfb06c87f0141f821a5d7805ff475ba98ef0e7",
+          "lastSyncedAt": "2026-12-21T05:08:48.972Z"
         }
       ]
     },
