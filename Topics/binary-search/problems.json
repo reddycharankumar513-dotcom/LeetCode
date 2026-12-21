@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T05:00:54.261Z",
+  "updatedAt": "2026-12-21T05:01:05.425Z",
   "problems": [
     {
       "frontendId": "153",
@@ -84,6 +84,26 @@
           "path": "1482-minimum-number-of-days-to-make-m-bouquets/1482-minimum-number-of-days-to-make-m-bouquets.py",
           "sha": "96112b6560ef09877e6fd08a1bce4466a5eafc23",
           "lastSyncedAt": "2026-12-21T05:00:54.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2302",
+      "title": "Count Subarrays With Score Less Than K",
+      "slug": "count-subarrays-with-score-less-than-k",
+      "problemName": "2302-count-subarrays-with-score-less-than-k",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-score-less-than-k/",
+      "folderPath": "2302-count-subarrays-with-score-less-than-k/",
+      "readmePath": "2302-count-subarrays-with-score-less-than-k/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2302-count-subarrays-with-score-less-than-k.py",
+          "path": "2302-count-subarrays-with-score-less-than-k/2302-count-subarrays-with-score-less-than-k.py",
+          "sha": "ea127926ce7c15dd56b53f28e6581c59a246a31e",
+          "lastSyncedAt": "2026-12-21T05:01:05.425Z"
         }
       ]
     }
