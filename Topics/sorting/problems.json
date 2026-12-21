@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-21T05:05:32.297Z",
+  "updatedAt": "2026-12-21T05:07:51.660Z",
   "problems": [
     {
       "frontendId": "2225",
@@ -24,6 +24,26 @@
           "path": "2225-find-players-with-zero-or-one-losses/2225-find-players-with-zero-or-one-losses.py",
           "sha": "47793bececefccb78f296f336dc74c582888a2b6",
           "lastSyncedAt": "2026-12-21T05:02:45.982Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2333",
+      "title": "Minimum Sum of Squared Difference",
+      "slug": "minimum-sum-of-squared-difference",
+      "problemName": "2333-minimum-sum-of-squared-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-sum-of-squared-difference/",
+      "folderPath": "2333-minimum-sum-of-squared-difference/",
+      "readmePath": "2333-minimum-sum-of-squared-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2333-minimum-sum-of-squared-difference.py",
+          "path": "2333-minimum-sum-of-squared-difference/2333-minimum-sum-of-squared-difference.py",
+          "sha": "56cef28d65073c6a153aab279c6e3a40d0d039e4",
+          "lastSyncedAt": "2026-12-21T05:07:51.660Z"
         }
       ]
     },
