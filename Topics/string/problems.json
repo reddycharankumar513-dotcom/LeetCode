@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:08:17.955Z",
+  "updatedAt": "2026-12-21T05:08:25.066Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.py",
           "sha": "0e99e5e277a871a51e020a971033f3321eb2e8ed",
           "lastSyncedAt": "2026-12-21T05:03:50.794Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "301",
+      "title": "Remove Invalid Parentheses",
+      "slug": "remove-invalid-parentheses",
+      "problemName": "0301-remove-invalid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-invalid-parentheses/",
+      "folderPath": "0301-remove-invalid-parentheses/",
+      "readmePath": "0301-remove-invalid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0301-remove-invalid-parentheses.py",
+          "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.py",
+          "sha": "0b3ad1b4b72581597350819f5509fe5e6676e0e2",
+          "lastSyncedAt": "2026-12-21T05:08:25.066Z"
         }
       ]
     },
