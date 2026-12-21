@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:02:21.623Z",
+  "updatedAt": "2026-12-21T05:02:45.982Z",
   "problems": [
     {
       "frontendId": "33",
@@ -184,6 +184,26 @@
           "path": "1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.py",
           "sha": "56a40d699733cbc4ccc42e69ea9f47cb666ad0a4",
           "lastSyncedAt": "2026-12-21T04:59:57.467Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2225",
+      "title": "Find Players With Zero or One Losses",
+      "slug": "find-players-with-zero-or-one-losses",
+      "problemName": "2225-find-players-with-zero-or-one-losses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-players-with-zero-or-one-losses/",
+      "folderPath": "2225-find-players-with-zero-or-one-losses/",
+      "readmePath": "2225-find-players-with-zero-or-one-losses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2225-find-players-with-zero-or-one-losses.py",
+          "path": "2225-find-players-with-zero-or-one-losses/2225-find-players-with-zero-or-one-losses.py",
+          "sha": "47793bececefccb78f296f336dc74c582888a2b6",
+          "lastSyncedAt": "2026-12-21T05:02:45.982Z"
         }
       ]
     },
