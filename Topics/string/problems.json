@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:02:01.792Z",
+  "updatedAt": "2026-12-21T05:02:17.583Z",
   "problems": [
+    {
+      "frontendId": "1446",
+      "title": "Consecutive Characters",
+      "slug": "consecutive-characters",
+      "problemName": "1446-consecutive-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/consecutive-characters/",
+      "folderPath": "1446-consecutive-characters/",
+      "readmePath": "1446-consecutive-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1446-consecutive-characters.py",
+          "path": "1446-consecutive-characters/1446-consecutive-characters.py",
+          "sha": "80eca3d27d8e243c55246c1381e095ce80aca637",
+          "lastSyncedAt": "2026-12-21T05:02:17.583Z"
+        }
+      ]
+    },
     {
       "frontendId": "1844",
       "title": "Replace All Digits with Characters",
