@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:02:26.997Z",
+  "updatedAt": "2026-12-21T05:02:45.982Z",
   "problems": [
     {
       "frontendId": "141",
@@ -24,6 +24,26 @@
           "path": "0141-linked-list-cycle/0141-linked-list-cycle.py",
           "sha": "11b39969db1922c9243d326770c18a2d09764840",
           "lastSyncedAt": "2026-12-21T05:02:26.997Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2225",
+      "title": "Find Players With Zero or One Losses",
+      "slug": "find-players-with-zero-or-one-losses",
+      "problemName": "2225-find-players-with-zero-or-one-losses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-players-with-zero-or-one-losses/",
+      "folderPath": "2225-find-players-with-zero-or-one-losses/",
+      "readmePath": "2225-find-players-with-zero-or-one-losses/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2225-find-players-with-zero-or-one-losses.py",
+          "path": "2225-find-players-with-zero-or-one-losses/2225-find-players-with-zero-or-one-losses.py",
+          "sha": "47793bececefccb78f296f336dc74c582888a2b6",
+          "lastSyncedAt": "2026-12-21T05:02:45.982Z"
         }
       ]
     },
