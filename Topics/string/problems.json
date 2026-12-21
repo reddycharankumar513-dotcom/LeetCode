@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-21T05:02:57.559Z",
+  "updatedAt": "2026-12-21T05:03:05.279Z",
   "problems": [
     {
       "frontendId": "392",
@@ -92,6 +92,26 @@
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.py",
           "sha": "e7adf21f73f003f8d39da1f1ffaebbc10c40939f",
           "lastSyncedAt": "2026-12-21T05:01:17.594Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2011",
+      "title": "Final Value of Variable After Performing Operations",
+      "slug": "final-value-of-variable-after-performing-operations",
+      "problemName": "2011-final-value-of-variable-after-performing-operations",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/final-value-of-variable-after-performing-operations/",
+      "folderPath": "2011-final-value-of-variable-after-performing-operations/",
+      "readmePath": "2011-final-value-of-variable-after-performing-operations/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2011-final-value-of-variable-after-performing-operations.cpp",
+          "path": "2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.cpp",
+          "sha": "d05b23512b20cfb6e8879d1f57734d231166596a",
+          "lastSyncedAt": "2026-12-21T05:03:05.279Z"
         }
       ]
     },
