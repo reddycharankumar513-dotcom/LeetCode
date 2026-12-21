@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-21T05:01:05.425Z",
+  "updatedAt": "2026-12-21T05:02:38.467Z",
   "problems": [
     {
       "frontendId": "2302",
@@ -24,6 +24,26 @@
           "path": "2302-count-subarrays-with-score-less-than-k/2302-count-subarrays-with-score-less-than-k.py",
           "sha": "ea127926ce7c15dd56b53f28e6581c59a246a31e",
           "lastSyncedAt": "2026-12-21T05:01:05.425Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2379",
+      "title": "Minimum Recolors to Get K Consecutive Black Blocks",
+      "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
+      "problemName": "2379-minimum-recolors-to-get-k-consecutive-black-blocks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "folderPath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/",
+      "readmePath": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2379-minimum-recolors-to-get-k-consecutive-black-blocks.py",
+          "path": "2379-minimum-recolors-to-get-k-consecutive-black-blocks/2379-minimum-recolors-to-get-k-consecutive-black-blocks.py",
+          "sha": "c44906a44f70c6a99ad74abb1775a87df2ab6d00",
+          "lastSyncedAt": "2026-12-21T05:02:38.467Z"
         }
       ]
     }
