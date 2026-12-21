@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T05:01:18.322Z",
+  "updatedAt": "2026-12-21T05:03:21.175Z",
   "problems": [
     {
       "frontendId": "33",
@@ -84,6 +84,26 @@
           "path": "0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.py",
           "sha": "7dc55a1e5c7afa2e643aa28c246970ddad633f65",
           "lastSyncedAt": "2026-12-21T04:59:44.025Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1208",
+      "title": "Get Equal Substrings Within Budget",
+      "slug": "get-equal-substrings-within-budget",
+      "problemName": "1208-get-equal-substrings-within-budget",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/get-equal-substrings-within-budget/",
+      "folderPath": "1208-get-equal-substrings-within-budget/",
+      "readmePath": "1208-get-equal-substrings-within-budget/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1208-get-equal-substrings-within-budget.py",
+          "path": "1208-get-equal-substrings-within-budget/1208-get-equal-substrings-within-budget.py",
+          "sha": "135f33f81c6771d0086d01a95d7d27818022c728",
+          "lastSyncedAt": "2026-12-21T05:03:21.175Z"
         }
       ]
     },
