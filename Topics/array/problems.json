@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T05:04:53.860Z",
+  "updatedAt": "2026-12-21T05:05:18.960Z",
   "problems": [
     {
       "frontendId": "33",
@@ -364,6 +364,26 @@
           "path": "2302-count-subarrays-with-score-less-than-k/2302-count-subarrays-with-score-less-than-k.py",
           "sha": "ea127926ce7c15dd56b53f28e6581c59a246a31e",
           "lastSyncedAt": "2026-12-21T05:01:05.425Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2913",
+      "title": "Subarrays Distinct Element Sum of Squares I",
+      "slug": "subarrays-distinct-element-sum-of-squares-i",
+      "problemName": "2913-subarrays-distinct-element-sum-of-squares-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/",
+      "folderPath": "2913-subarrays-distinct-element-sum-of-squares-i/",
+      "readmePath": "2913-subarrays-distinct-element-sum-of-squares-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2913-subarrays-distinct-element-sum-of-squares-i.py",
+          "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.py",
+          "sha": "7cd449bc568211a1b5eed87cf66b6160e19a9f20",
+          "lastSyncedAt": "2026-12-21T05:05:18.960Z"
         }
       ]
     },
