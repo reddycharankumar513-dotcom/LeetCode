@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T05:00:24.069Z",
+  "updatedAt": "2026-12-21T05:01:50.286Z",
   "problems": [
     {
       "frontendId": "2295",
@@ -24,6 +24,26 @@
           "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.py",
           "sha": "30f5b72df4d4d313c48996b6e754d33735efbf5f",
           "lastSyncedAt": "2026-12-21T05:00:24.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2351",
+      "title": "First Letter to Appear Twice",
+      "slug": "first-letter-to-appear-twice",
+      "problemName": "2351-first-letter-to-appear-twice",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-letter-to-appear-twice/",
+      "folderPath": "2351-first-letter-to-appear-twice/",
+      "readmePath": "2351-first-letter-to-appear-twice/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2351-first-letter-to-appear-twice.py",
+          "path": "2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py",
+          "sha": "69942b1ec462f263a87d63e7c932f0455aeb025f",
+          "lastSyncedAt": "2026-12-21T05:01:50.286Z"
         }
       ]
     }
