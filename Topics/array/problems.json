@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T04:59:57.467Z",
+  "updatedAt": "2026-12-21T05:00:16.873Z",
   "problems": [
     {
       "frontendId": "153",
@@ -84,6 +84,26 @@
           "path": "1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.py",
           "sha": "56a40d699733cbc4ccc42e69ea9f47cb666ad0a4",
           "lastSyncedAt": "2026-12-21T04:59:57.467Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2256-minimum-average-difference.py",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
+          "sha": "ca8078d43f4f3e633206c578a6fb5a4b8bd453db",
+          "lastSyncedAt": "2026-12-21T05:00:16.873Z"
         }
       ]
     }
