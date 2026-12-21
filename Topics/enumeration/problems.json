@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "enumeration",
+    "name": "Enumeration",
+    "tagId": "61066"
+  },
+  "updatedAt": "2026-12-21T05:05:04.232Z",
+  "problems": [
+    {
+      "frontendId": "4102",
+      "title": "Count Valid Substrings I",
+      "slug": "count-valid-substrings-i",
+      "problemName": "4102-count-valid-substrings-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-valid-substrings-i/",
+      "folderPath": "4102-count-valid-substrings-i/",
+      "readmePath": "4102-count-valid-substrings-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4102-count-valid-substrings-i.py",
+          "path": "4102-count-valid-substrings-i/4102-count-valid-substrings-i.py",
+          "sha": "eea9ce39f86efd23a7d67b98422bf7ac1a82c3cd",
+          "lastSyncedAt": "2026-12-21T05:05:04.232Z"
+        }
+      ]
+    }
+  ]
+}
