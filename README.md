@@ -6,16 +6,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 3 | 5 | 0 |
+| 19 | 8 | 11 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 5 |
+| 1 days | 4 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
+| 2026-10-11 | 2 |
+| 2026-11-01 | 1 |
+| 2026-11-07 | 2 |
+| 2026-11-08 | 1 |
+| 2026-11-15 | 1 |
+| 2026-12-03 | 1 |
+| 2026-12-05 | 2 |
+| 2026-12-06 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 3 |
@@ -26,32 +34,51 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 50% |
-| Binary Search | 3 | 38% |
-| String | 2 | 25% |
-| Linked List | 1 | 13% |
-| Math | 1 | 13% |
-| Recursion | 1 | 13% |
-| Two Pointers | 1 | 13% |
+| Array | 6 | 32% |
+| String | 4 | 21% |
+| Binary Search | 3 | 16% |
+| Enumeration | 1 | 5% |
+| Linked List | 1 | 5% |
+| Math | 1 | 5% |
+| Recursion | 1 | 5% |
+| Simulation | 1 | 5% |
+| Stack | 1 | 5% |
+| Two Pointers | 1 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
-| [Binary Search](Topics/binary-search/) | 6 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
-| [Hash Table](Topics/hash-table/) | 1 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Array](Topics/array/) | 24 |
+| [Backtracking](Topics/backtracking/) | 1 |
+| [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
+| [Binary Search](Topics/binary-search/) | 10 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 4 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 2 |
+| [Counting](Topics/counting/) | 4 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Enumeration](Topics/enumeration/) | 2 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
+| [Graph Theory](Topics/graph/) | 1 |
+| [Greedy](Topics/greedy/) | 6 |
+| [Hash Table](Topics/hash-table/) | 12 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
+| [Linked List](Topics/linked-list/) | 6 |
 | [Math](Topics/math/) | 4 |
 | [Memoization](Topics/memoization/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 3 |
-| [Recursion](Topics/recursion/) | 3 |
-| [Simulation](Topics/simulation/) | 1 |
-| [Sliding Window](Topics/sliding-window/) | 1 |
-| [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 6 |
+| [Recursion](Topics/recursion/) | 5 |
+| [Segment Tree](Topics/segment-tree/) | 1 |
+| [Simulation](Topics/simulation/) | 3 |
+| [Sliding Window](Topics/sliding-window/) | 9 |
+| [Sorting](Topics/sorting/) | 4 |
+| [Stack](Topics/stack/) | 5 |
+| [String](Topics/string/) | 22 |
+| [Topological Sort](Topics/topological-sort/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 6 |
 <!---LeetHub Summary End-->
 
 <!---LeetCode Topics Start-->
