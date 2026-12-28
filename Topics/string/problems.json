@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-28T12:02:22.526Z",
+  "updatedAt": "2026-12-28T12:11:01.900Z",
   "problems": [
     {
       "frontendId": "3",
@@ -164,6 +164,26 @@
           "path": "1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.py",
           "sha": "8747e5d9d71e83ac16d69714e1b896b9803b8fcd",
           "lastSyncedAt": "2026-12-21T05:08:17.955Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1071",
+      "title": "Greatest Common Divisor of Strings",
+      "slug": "greatest-common-divisor-of-strings",
+      "problemName": "1071-greatest-common-divisor-of-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/greatest-common-divisor-of-strings/",
+      "folderPath": "1071-greatest-common-divisor-of-strings/",
+      "readmePath": "1071-greatest-common-divisor-of-strings/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1071-greatest-common-divisor-of-strings.py",
+          "path": "1071-greatest-common-divisor-of-strings/1071-greatest-common-divisor-of-strings.py",
+          "sha": "5f347e354f171bff3ac585d7cab6f60ac35ffcf9",
+          "lastSyncedAt": "2026-12-28T12:11:01.900Z"
         }
       ]
     },
