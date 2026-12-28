@@ -99,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -106,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
+| [1071-greatest-common-divisor-of-strings](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -134,4 +136,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1768-merge-strings-alternately](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 <!---LeetCode Topics End-->
