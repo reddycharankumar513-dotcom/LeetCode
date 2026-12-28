@@ -6,7 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 20 | 9 | 11 | 0 |
+| 21 | 10 | 11 | 0 |
 
 ## Activity
 
@@ -29,22 +29,22 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-13 | 3 |
 | 2026-12-14 | 2 |
 | 2026-12-21 | 1 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 6 | 30% |
-| String | 5 | 25% |
-| Binary Search | 3 | 15% |
+| Array | 6 | 29% |
+| String | 6 | 29% |
+| Binary Search | 3 | 14% |
+| Math | 2 | 10% |
 | Two Pointers | 2 | 10% |
 | Enumeration | 1 | 5% |
+| Euclidean Algorithm | 1 | 5% |
+| Greatest Common Divisor | 1 | 5% |
 | Linked List | 1 | 5% |
-| Math | 1 | 5% |
 | Recursion | 1 | 5% |
-| Simulation | 1 | 5% |
-| Stack | 1 | 5% |
 
 ## Topics
 
@@ -62,13 +62,15 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 2 |
+| [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 6 |
 | [Hash Table](Topics/hash-table/) | 12 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Linked List](Topics/linked-list/) | 6 |
-| [Math](Topics/math/) | 4 |
+| [Math](Topics/math/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 6 |
 | [Recursion](Topics/recursion/) | 5 |
@@ -77,7 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 23 |
+| [String](Topics/string/) | 24 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
