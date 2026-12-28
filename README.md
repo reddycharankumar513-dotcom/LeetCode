@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 19 | 8 | 11 | 0 |
+| 20 | 9 | 11 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 13 |
+| 1 days | 4 days | 14 |
 
 | Date | Problems |
 | --- | ---: |
@@ -29,21 +29,22 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-13 | 3 |
 | 2026-12-14 | 2 |
 | 2026-12-21 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 6 | 32% |
-| String | 4 | 21% |
-| Binary Search | 3 | 16% |
+| Array | 6 | 30% |
+| String | 5 | 25% |
+| Binary Search | 3 | 15% |
+| Two Pointers | 2 | 10% |
 | Enumeration | 1 | 5% |
 | Linked List | 1 | 5% |
 | Math | 1 | 5% |
 | Recursion | 1 | 5% |
 | Simulation | 1 | 5% |
 | Stack | 1 | 5% |
-| Two Pointers | 1 | 5% |
 
 ## Topics
 
@@ -76,9 +77,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 22 |
+| [String](Topics/string/) | 23 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
 
 <!---LeetCode Topics Start-->
