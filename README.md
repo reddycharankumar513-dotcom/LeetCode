@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0162-find-peak-element/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+| [0605-can-place-flowers](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0605-can-place-flowers/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -126,6 +127,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0605-can-place-flowers](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/0605-can-place-flowers/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/reddycharankumar513-dotcom/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
